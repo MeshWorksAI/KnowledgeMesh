@@ -1,0 +1,13 @@
+Payment Failures Guide
+
+Payments may fail due to insufficient balance, incorrect card details, expired cards, or bank-side restrictions.
+
+Users are advised to verify their details and retry the transaction.
+
+For recurring payments, if the transaction fails, the system retries the payment after 24 hours.
+
+Chargeback resolution may take up to 45 days depending on the network rules.
+
+Suspicious transactions are monitored using fraud detection systems.
+
+Transactions may be blocked or flagged for manual review if risk signals are detected.

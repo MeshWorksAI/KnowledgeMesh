@@ -1,0 +1,26 @@
+Refund Policy
+
+Refunds are processed within 5 to 7 business days after the request is approved. 
+The exact time may vary depending on the customer's bank processing times.
+
+If a transaction is declined, the amount is usually reversed within 24 to 48 hours. 
+However, some banks may take longer to reflect the reversal.
+
+Payment Failures
+
+A payment may fail due to insufficient balance, incorrect card details, expired cards, 
+or bank-side restrictions. Users are advised to verify their details and retry.
+
+For recurring payments, if the transaction fails, the system retries the payment after 24 hours.
+
+Chargebacks
+
+Customers can raise a chargeback request through their issuing bank. 
+Chargeback resolution may take up to 45 days depending on the network rules.
+
+Security and Fraud
+
+All transactions are monitored using fraud detection systems. 
+Suspicious transactions may be blocked or flagged for manual review.
+
+Users may be required to complete additional verification steps for high-risk transactions.

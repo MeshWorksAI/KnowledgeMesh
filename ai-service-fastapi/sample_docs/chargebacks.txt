@@ -1,0 +1,13 @@
+Chargeback Handling Process
+
+Customers can raise a chargeback request if they identify an unauthorized transaction.
+
+The investigation process involves collecting transaction logs, merchant records, and network evidence.
+
+Chargeback disputes can remain open for several weeks depending on card network timelines.
+
+Merchants are notified immediately after a chargeback is initiated.
+
+If the dispute is resolved in favor of the customer, the amount is refunded to the original payment method.
+
+Frequent chargebacks may impact merchant risk ratings.

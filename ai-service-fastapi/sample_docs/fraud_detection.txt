@@ -1,0 +1,13 @@
+Fraud Detection Rules
+
+The fraud monitoring system analyzes unusual transaction patterns in real time.
+
+Transactions originating from new locations or devices may trigger additional verification steps.
+
+High-value transactions may require OTP verification before approval.
+
+Repeated failed attempts can temporarily block a payment method.
+
+Machine learning models are used to identify suspicious spending behavior.
+
+Risk scores are calculated using transaction history, device fingerprinting, and behavioral signals.
